@@ -18,3 +18,23 @@
 ![메인화면](https://github.com/dltldud2kr/flambus-backend/assets/105353307/9bfe602b-b474-4319-99cf-df70bbd09cb6)
 ![메인화면2](https://github.com/dltldud2kr/flambus-backend/assets/105353307/7cf189ed-5b5a-4c50-b1a2-26c6ec4a2138)
 ![메인화면3](https://github.com/dltldud2kr/flambus-backend/assets/105353307/29d612e0-457e-4df6-b8b8-3433634c1d3d)
+
+---
+
+### 검색
+![검색](https://github.com/dltldud2kr/flambus-backend/assets/105353307/bd65f831-c556-41a8-b83b-caf96926efb0)
+![검색창](https://github.com/dltldud2kr/flambus-backend/assets/105353307/b1a43de7-0fcd-44fb-b389-f39937acc9df)
+
+---
+
+### 리뷰
+![리뷰6](https://github.com/dltldud2kr/flambus-backend/assets/105353307/5fcd6451-1baf-4b9a-8652-8c7aed59037b)
+![리뷰8](https://github.com/dltldud2kr/flambus-backend/assets/105353307/de1e9273-d141-4c9a-bd20-3c84a47dbb50)
+
+---
+
+### 프로필
+![프로필](https://github.com/dltldud2kr/flambus-backend/assets/105353307/e4abaf1f-5328-4c77-a319-69a18b7a3945)
+![프로필3](https://github.com/dltldud2kr/flambus-backend/assets/105353307/8dfea3e8-7171-4d61-a479-4d535f62a10e)
+
+
