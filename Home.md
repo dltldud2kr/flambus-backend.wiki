@@ -14,7 +14,7 @@
 ### 메인화면
 
 ![메인화면4](https://github.com/dltldud2kr/flambus-backend/assets/105353307/33ecc2e3-5614-4c4c-b7e6-50ac4d5d2412)
-![메이노하면5](https://github.com/dltldud2kr/flambus-backend/assets/105353307/4a1423bd-6cd2-47d1-835c-a0866136169d)
+![메인화면5](https://github.com/dltldud2kr/flambus-backend/assets/105353307/4ff0dcae-8669-4b84-a3de-fa4bef8bdddc)
 ![메인화면](https://github.com/dltldud2kr/flambus-backend/assets/105353307/9bfe602b-b474-4319-99cf-df70bbd09cb6)
 ![메인화면2](https://github.com/dltldud2kr/flambus-backend/assets/105353307/7cf189ed-5b5a-4c50-b1a2-26c6ec4a2138)
 ![메인화면3](https://github.com/dltldud2kr/flambus-backend/assets/105353307/29d612e0-457e-4df6-b8b8-3433634c1d3d)
